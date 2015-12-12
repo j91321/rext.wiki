@@ -1,5 +1,9 @@
 ### Installation
-Download REXT
+Git clone REXT repository (this is the recommended way if you wish for REXT update command to work)
+
+    $ git clone https://github.com/j91321/rext.git
+
+or download REXT
 
     $ wget https://github.com/j91321/rext/archive/master.zip
     $ unzip master.zip
