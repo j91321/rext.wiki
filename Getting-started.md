@@ -1,0 +1,20 @@
+### Installation
+Download REXT
+
+    $ wget https://github.com/j91321/rext/archive/master.zip
+    $ unzip master.zip
+Install requests dependency
+
+Using pip:
+
+    $ pip install requests
+
+or on Ubuntu:
+
+    $ sudo apt-get install python3-requests
+
+### Running REXT
+
+Start REXT console
+
+    $ python3 rext.py
