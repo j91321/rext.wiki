@@ -5,4 +5,4 @@
 * [Supported platforms](https://github.com/j91321/rext/wiki/Supported-platforms)
 
 ### Contribution
-* Creating module
+* [Creating module](https://github.com/j91321/rext/wiki/Creating-module)
