@@ -85,7 +85,24 @@ exit  help  mac  run  set
 misc/arris/dg860a_mac2wps>
 ```
 
-So far there is no command that will print what the module is for, you can see the module description in it's source file. But the file name and list of available commands can give you hint. Module loaded in previous example generates WPS pin for Arris DG860A router based on mac. 
+Typing _info_ when module is loaded will print basic information about module and its options.
+```
+misc/arris/dg860a_mac2wps>info
+
+Name:ARRIS DG860A WPS PIN Generator
+File:dg860a_mac2wps.py
+Author:Ján Trenčanský
+License: GNU GPL v3
+Created: 23.7.2015
+Description: Generates WPS pin for Arris DG860A router based on mac
+Based on: Work of Justin Oberdorf https://packetstormsecurity.com/files/123631/ARRIS-DG860A-WPS-PIN-Generator.html
+
+Options:
+    Name        Description
+
+    mac         MAC address used as input for WPS pin generation
+misc/arris/dg860a_mac2wps>
+```
 
 Here you can use command _mac_ to print current MAC address or use command _set_ to set new MAC address. After you are done with configuration of module properties you can execute it with _run_ command (this applies for all modules disregarding of their type). Some basic validations are in place that will prevent you in setting incorrect values.
 
