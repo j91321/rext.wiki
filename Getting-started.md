@@ -12,10 +12,14 @@ Install requests dependency
 Using pip:
 
     $ pip install requests
+    $ pip install paramiko
+    $ pip install beautifulsoup4
 
 or on Ubuntu:
 
     $ sudo apt-get install python3-requests
+    $ sudo apt-get install python3-paramiko
+    $ sudo apt-get install python3-bs4
 
 ### Running REXT
 
