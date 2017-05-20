@@ -117,12 +117,12 @@ misc/arris/dg860a_mac2wps>run
 Success: 
 WPS PIN: 62175401
 ```
-Now that the module was executed you may wish to load different module. You can do this by typing _exit_ command. This command will exit only the current module and return you to the main REXT console. If you type it again it will exit REXT. 
+Now that the module was executed you may wish to load different module. You can do this by typing _back_ command. This command will exit only the current module and return you to the main REXT console. If you type _exit_ it will exit REXT. 
 
 You can use _unload_ command to get to REXT root directory. But this is not necessary since _load_ command works with absolute paths you can use.
 
 ```
-misc/arris/dg860a_mac2wps>exit
+misc/arris/dg860a_mac2wps>back
 misc/arris/>unload
 >show
 exploits
